@@ -21,8 +21,12 @@
 
 ## 統計的かな漢字変換
 
-- [ChaIME](https://cl.sd.tmu.ac.jp/~komachi/chaime/index.html)
+- [あいまいな日本語のかな漢字変換](https://cl.sd.tmu.ac.jp/~komachi/papers/sprosym2008-ime.pdf)
+  - [ChaIME](https://cl.sd.tmu.ac.jp/~komachi/chaime/index.html)
 - [統計的かな漢字変換システム Mozc](https://www.anlp.jp/proceedings/annual_meeting/2011/pdf_dir/C4-3.pdf)
+- [確率的モデルによる仮名漢字変換](http://www.lsta.media.kyoto-u.ac.jp/publications/40-07-2946.pdf)
+
+mozc はこれ。
 
 ## 識別モデル
 
@@ -32,6 +36,10 @@ https://www.anlp.jp/proceedings/annual_meeting/2011/pdf_dir/C4-6.pdf
 - 構造化SVM
 
 などを用いて作る。
+
+
+
+[統計的かな漢字変換システム Mozc](https://www.anlp.jp/proceedings/annual_meeting/2011/pdf_dir/C4-3.pdf) で述べられているようなデメリットも有る。
 
 # 共起コスト
 
