@@ -21,7 +21,8 @@
 
 ## 統計的かな漢字変換
 
-
+- [ChaIME](https://cl.sd.tmu.ac.jp/~komachi/chaime/index.html)
+- [統計的かな漢字変換システム Mozc](https://www.anlp.jp/proceedings/annual_meeting/2011/pdf_dir/C4-3.pdf)
 
 ## 識別モデル
 
